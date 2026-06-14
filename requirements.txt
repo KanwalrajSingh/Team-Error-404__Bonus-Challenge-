@@ -1,0 +1,10 @@
+sentence-transformers
+faiss-cpu
+chromadb
+moss
+python-dotenv
+numpy
+pandas
+matplotlib
+seaborn
+requests
